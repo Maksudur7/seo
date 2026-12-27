@@ -1,8 +1,8 @@
+import utils.session
 import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
-import utils.session
 import sys, os
 if sys.stdout is not None and hasattr(sys.stdout, 'reconfigure'):
     try:
